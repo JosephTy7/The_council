@@ -156,7 +156,7 @@
   {
     "id": "gary-mbuyi",
     "name": "Gary Mbuyi",
-    "title": "Web Developer • Data Analyst • Hardware Engineer",
+    "title": "Web Developer • System Admin • Hardware Engineer",
     "avatar": "/avatars/Gary.jpg",
     "location": "Chingola / Lusaka, Zambia",
     "theme": "gold",
@@ -166,7 +166,7 @@
       "linkedin": "https://www.linkedin.com/in/gary-mbuyi-97843b31a/",
       "github": "https://github.com/GaryMbuyi11"
     },
-    "bio": "A graduate from cavendish holding a bachelor of science in computing with strong web development skills and a passion for solving real-world problems using technology. Experienced with a broad tech stack and currently expanding into Python and React for data and dynamic apps.",
+    "bio": "A software developer with great attention to detail, proficient in React and marvelous understanding for systems, providing great systems support. Experienced with a broad tech stack and currently expanding into Python and React native for data and dynamic mobile apps.",
     "education": [
       {
         "degree": "Grade 12 Certificate",
@@ -194,8 +194,14 @@
       {
         "role": "Web Developer",
         "company": "CoreLink Consulting limited",
-        "period": "2025 – present",
+        "period": "2025 – 2026",
         "description": "Taking a web development internship role, contributing to front-end and back-end web projects using modern technologies"
+      },
+      {
+        "role": "System Administrator",
+        "company": "Zamtel Zambia",
+        "period": "2026 – Present",
+        "description": "Providing Support for all enterprise systems including mobile money"
       }
     ],
     "skills": [
@@ -210,8 +216,14 @@
       { "name": "Problem Solving", "level": 85 },
       { "name": "React", "level": 60 }
     ],
-    "softSkills": ["Problem Solving", "Scalable Design Thinking", "Team Collaboration", "STEM Innovation"],
+    "softSkills": ["Problem Solving", "Scalable Design Thinking", "Team Collaboration", "STEM Innovation", "System Support"],
     "projects": [
+      {
+        "title": "Student Room Management System",
+        "description": "A management system used to manage the registration, allocation and maintenance of a student living at a certain hostel",
+        "url": "#",
+        "tech": ["React", "NodeJS", "Tailwind CSS", "SQL"]
+      },
       {
         "title": "Mental Health Chatbot",
         "description": "AI-powered chatbot with Python backend and responsive frontend for mental health support",
